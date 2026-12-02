@@ -1,4 +1,4 @@
-module github.com/xmidt-org/urlegit
+module github.com/rdkcentral/urlegit
 
 go 1.20
 

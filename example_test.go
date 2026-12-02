@@ -6,7 +6,7 @@ package urlegit_test
 import (
 	"fmt"
 
-	"github.com/xmidt-org/urlegit"
+	"github.com/rdkcentral/urlegit"
 )
 
 func Example() {
