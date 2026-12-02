@@ -3,11 +3,15 @@
 URLegit is a library for validating URLs.
 
 
-[![Build Status](https://github.com/xmidt-org/urlegit/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/urlegit/actions/workflows/ci.yml)
-[![codecov.io](https://codecov.io/github/xmidt-org/urlegit/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/urlegit?branch=main)
-[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/urlegit/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/urlegit.svg)](https://github.com/xmidt-org/urlegit/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/urlegit)](https://pkg.go.dev/github.com/xmidt-org/urlegit)
+[![Build Status](https://github.com/rdkcentral/urlegit/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/urlegit/actions/workflows/ci.yml)
+[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/urlegit/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/urlegit.svg)](https://github.com/rdkcentral/urlegit/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/urlegit)](https://pkg.go.dev/github.com/rdkcentral/urlegit)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/urlegit](https://github.com/xmidt-org/urlegit).
+> The Go module path is now `github.com/rdkcentral/urlegit`. To migrate, change
+> imports of `github.com/xmidt-org/urlegit` to `github.com/rdkcentral/urlegit`.
 
 ## Summary
 
@@ -22,7 +26,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/xmidt-org/urlegit"
+	"github.com/rdkcentral/urlegit"
 )
 
 func main() {
